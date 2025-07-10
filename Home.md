@@ -9,3 +9,6 @@ If you want to add a new user, add the corresponding folder in /content/authors 
 
 Alternatively, I use Netlify Identity to get a more convenient way to add new content to the page. 
 
+The website uses some scripts that ale located in /scripts
+- update_publications.py takes the most 3 arXiv preprints for each of the predefined authors (the PIs for now)
+
